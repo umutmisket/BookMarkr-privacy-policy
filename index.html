@@ -1,30 +1,110 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Privacy Policy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookMarkr - Privacy Policy</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #F8F9FC;
+        color: #1A1D2E;
+        line-height: 1.7;
+        padding: 40px 20px;
+      }
+      .container {
+        max-width: 680px;
+        margin: 0 auto;
+        background: #fff;
+        border-radius: 20px;
+        padding: 48px 40px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+      }
+      h1 {
+        font-size: 28px;
+        font-weight: 800;
+        margin-bottom: 6px;
+      }
+      .subtitle {
+        color: #8B8FA3;
+        font-size: 14px;
+        margin-bottom: 32px;
+      }
+      h2 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-top: 28px;
+        margin-bottom: 8px;
+        color: #3A3F5C;
+      }
+      p, li {
+        font-size: 15px;
+        color: #5A5F7A;
+      }
+      ul {
+        padding-left: 20px;
+        margin-top: 8px;
+      }
+      li { margin-bottom: 4px; }
+      .contact-link {
+        color: #667eea;
+        text-decoration: none;
+      }
+      .contact-link:hover { text-decoration: underline; }
+      .footer {
+        text-align: center;
+        margin-top: 36px;
+        padding-top: 24px;
+        border-top: 1px solid #F0F1F5;
+        color: #B8BCD0;
+        font-size: 13px;
+      }
+      @media (max-width: 520px) {
+        .container { padding: 32px 24px; border-radius: 0; }
+        body { padding: 0; }
+      }
+    </style>
   </head>
   <body>
-    <h1>Privacy Policy</h1>
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">BookMarkr &mdash; Last updated: April 5, 2026</p>
 
-    <p>This application does not collect, store, or share any personal data.</p>
+      <h2>Overview</h2>
+      <p>BookMarkr is a personal book tracking app. Your privacy is important to us. This policy explains what data the app accesses and how it is handled.</p>
 
-    <h2>Data Storage</h2>
-    <p>All data (such as scanned books, notes, and reading status) is stored locally on the user's device. This data never leaves the device and is not transmitted to any server.</p>
+      <h2>Data Storage</h2>
+      <p>All your data, including your book library, reading status, ratings, and notes, is stored locally on your device using an on-device database. This data is never uploaded to any server and never leaves your device.</p>
 
-    <h2>Camera Usage</h2>
-    <p>The application may request access to the device camera solely for scanning book barcodes. No images or data from the camera are stored or shared.</p>
+      <h2>Camera Usage</h2>
+      <p>The app requests camera access solely for scanning book barcodes (ISBN). No images or video are recorded, stored, or transmitted. The camera is used only in real-time to detect barcode data.</p>
 
-    <h2>Third-Party Services</h2>
-    <p>This application does not use any third-party services that collect user data.</p>
+      <h2>Network Requests</h2>
+      <p>When you scan a barcode, the app sends the ISBN number to the Open Library API (<code>openlibrary.org</code>) to retrieve book metadata such as title, author, description, and cover image. This is the only network request the app makes. No personal or identifying information is included in these requests.</p>
 
-    <h2>Children’s Privacy</h2>
-    <p>This application does not knowingly collect any personal information from children.</p>
+      <h2>Data We Do Not Collect</h2>
+      <p>BookMarkr does not collect, store, or share:</p>
+      <ul>
+        <li>Personal information (name, email, location)</li>
+        <li>Device identifiers or analytics</li>
+        <li>Usage or behavioral data</li>
+        <li>Advertising or tracking data</li>
+      </ul>
 
-    <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page.</p>
+      <h2>Third-Party Services</h2>
+      <p>The app uses the Open Library API solely for fetching book information. Open Library's own privacy policy applies to data processed by their servers. No other third-party services, analytics, or SDKs are used.</p>
 
-    <h2>Contact</h2>
-    <p>If you have any questions, you can contact us at: umutmisket01@gmail.com</p>
+      <h2>Children's Privacy</h2>
+      <p>This app does not knowingly collect any personal information from anyone, including children under 13.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be reflected on this page with an updated date.</p>
+
+      <h2>Contact</h2>
+      <p>If you have any questions about this policy, you can reach us at: <a class="contact-link" href="mailto:umutmisket01@gmail.com">umutmisket01@gmail.com</a></p>
+
+      <div class="footer">BookMarkr &copy; 2026</div>
+    </div>
   </body>
 </html>
